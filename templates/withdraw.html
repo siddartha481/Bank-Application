@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Withdraw</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h1><marquee behavior="alternate" direction="">Withdraw Here</marquee></h1>
+
+    <p>{{msg}}</p>
+    <form method="POST"     action="/withdraw">
+        <label>Enter amount:</label>
+        <input type="number" name="amount" min='1' required><br><br>
+        <button type="submit">submit</button>
+    
+    </form>
+    <a href="/dashboard">Back to Dashboard</a>
+</body>
+</html>
